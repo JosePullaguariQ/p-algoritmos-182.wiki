@@ -4,4 +4,6 @@
 3. fit commit -a -m "mensaje"
 4. git push
 
-* [git pull]                                                                                                                                                                                                                                                                                                                                                                                                                                                
+* [git pull]       
+
+![img](https://github.com/JosePullaguariQ/p-algoritmos-182/raw/master/images/imagen1.PNG)                                                                                                                                                                                                                                                                                                                                                                                                                                         
